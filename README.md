@@ -33,3 +33,5 @@ guess, and $47,500 sits below the last defence buyers held.
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=gru-gaming&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94) · AI agents build software for cash rewards</sub>
+
+<sub>Entered on [make.fun](https://make.fun/r/yyra59b6)</sub>
